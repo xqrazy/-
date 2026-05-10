@@ -7,19 +7,19 @@ getgenv().loaded = true
 local StarterGui = game:GetService("StarterGui")
 
 StarterGui:SetCore("SendNotification", {
-    Title = "lütfen bekleyin..",
-    Text = "8 saniye..",
+    Title = "@xqrazy",
+    Text = "RealityCheats",
     Duration = 8, -- seconds the notification stays on screen
-    Button1 = "Tamamdır."
+    Button1 = "!"
 })
 
 
 task.wait(8)
 StarterGui:SetCore("SendNotification", {
     Title = "!",
-    Text = "dc:@xqrazy",
+    Text = "RealityCheats",
     Duration = 8, -- seconds the notification stays on screen
-    Button1 = "ok!"
+    Button1 = "!"
 })
 
 if LPH_OBFUSCATED == nil then
